@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+    <title>Contact  |  Northstar Studio</title>
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">Northstar Studio</a>
+
+       <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">
+  ☰
+ 
+</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button class="chat-link" id="chat-toggle" type="button"
+        aria-expanded="false" aria-controls="chat-panel">
+  Chat
+</button>
+</nav>
+         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+  🌙
+  </button>
+        </header>
+        <main>
+            <section class="contact-layout">
+                <div class="contact-copy">
+                <p>Get in touch</p>
+                <h1>Let's create <br>something great.</h1>
+                <p>Tell us a little about your project. We'd love to hear from you.</p>
+
+                <div class="contact-note">
+                    <span class="note-star">✦</span>
+                <div>
+                <strong>Not sure where to begin?</strong>
+                <p>Tell us what you're trying to solve. We'll take it from there.</p>
+                </div>
+                </div>
+                </div>
+
+               
+               <form id="contact-form">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required minlength="2">
+
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required minlength="10"></textarea>
+
+                <button class="button" type="submit">Send message</button>
+                <p id="form-status" aria-live="polite"></p>
+               </form>
+            </section>
+           
+        </main>
+      <footer class="site-footer">
+  <div>
+    <a class="footer-brand" href="index.html">Northstar Studio</a>
+    <p>Thoughtful digital experiences for growing businesses.</p>
+  </div>
+<div class="footer-contact">
+  <a href="mailto:YOUR_EMAIL">spant2476@gmail.com</a>
+</div>
+  <div class="social-links">
+    <a href="https://www.instagram.com/" aria-label="Instagram">IG</a>
+    <a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a>
+    <a href="https://github.com/" aria-label="GitHub">GH</a>
+  </div>
+
+  <small>© 2026 Northstar Studio. All rights reserved.</small>
+</footer>
+<aside class="chat-panel" id="chat-panel" hidden>
+    <div class="chat-panel-header">
+        <strong>Northstar Quick Help</strong>
+        <button id="chat-close" type="button" aria-label="Close chat">×</button>
+    </div>
+    <p>Hi! What would you like to exlore? </p>
+    <a href="services.html">Explore our services</a>
+    <a href="about.html">Meet the studio</a>
+    <a href="contact.html#contact-form">Send a message</a>
+</aside>
+    <script src="app.js"></script>
+</body>
+</html>
