@@ -1,4 +1,6 @@
 # Northstar Studio
+## Live Demo
+[Visit Northstar Studio] https://sakshipant.github.io/northstar-studio/
 
 A responsive multi-page website for a digital studio.
 
